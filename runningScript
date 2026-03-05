@@ -1,0 +1,18 @@
+// npm init -y
+
+
+
+
+
+// for server ----->
+
+// npm install express cors dotenv
+// npm install nodemon --save-dev
+
+
+
+
+
+// install db--------->
+
+// npm install sequelize mysql2
